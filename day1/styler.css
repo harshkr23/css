@@ -1,0 +1,66 @@
+/* Tag Element selector /*
+/*h1{
+    background-color: pink;
+    font-size: 70px;
+}
+ul{
+    background-color: aquamarine;
+}
+h2{
+    background-color: blue;
+}*/
+
+/* id base selection # based selection */
+/*
+#First{
+    background-color: blue;
+}
+#second{
+    background-color: pink;
+} */
+
+/*Class based selection */
+
+/*.third{
+    background-color: green;
+}
+
+.fourth{
+    background-color: blueviolet;
+} */
+
+/* group based selection */
+/*
+h1,.fourth,#first{
+    background-color: aqua;
+} */
+
+h1{
+    font-size: 50px;
+}
+
+ul{
+    font-size: 20px;
+}
+
+/* li{
+    font-size: 2em;
+}*/
+
+html{
+    font-size: 40px;
+}
+
+/* h2{
+    font-size: 3rem;
+} */
+ /* h2{
+    
+      font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <300>;
+  font-style: normal;
+ } */
+
+
+ 
